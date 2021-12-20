@@ -1,0 +1,28 @@
+1. Da li želite da aplikacija omogući pretraživanje i dodavanje recepata?
+
+2. Da li želite da se omoguće još neke pretrage? Npr. po namirnicama ili po vrsti pripreme jela
+
+3. Da li postoje neka ograničenja koja želite da se uvedu kada su u pitanju jela? Npr. Ne smiju se unositi jela koja se 
+pripremaju više od tri sata. Koje kategorije jela želite da aplikacija posjeduje?
+
+4. Da li korisnik treba imati mogućnost kreiranja svog account-a, čime će moći pretraživati i dodavati recepte? 
+Da li je prilikom kreiranja account-a dovoljno unijeti ime, prezime i password ili želite da se unesu još neki podaci?
+
+5. Koje stavke u glavnom meniju želite? Npr. Neke od njih mogu biti 'Recepti', 'Namirnice' i 'Jela'.
+Da li želite dodati još neke ili želite da meni ima nešto skroz drugo?
+
+6. Da li želite da vaša aplikacija nudi i slike različitih jela?
+
+7. Da li želite da se za svaki recept omogući prikaz količine sastojaka u odnosu na unos broja serviranja? Npr. Ako se unese
+broj 2 (2 porcije) dobit ćete 60 g nečega, ali ako se unese broj 3, onda je 90 g itd.
+
+8. Da li želite da se nekako prikažu i nutritivne vrijednosti jela?
+
+9. Da li korisnik smije mijenjati recepte koje je već dodao?
+
+10. Kakav vizuelni izgled želite? Da li želite neke određene teme ili boje da preovladavaju na aplikaciji?
+
+11. Da li želite da su količine sastojaka izražene isključivo pomoću SI standardnih jedinica?
+
+12. Možete li samo kratko istaći najbitnije karakteristike aplikacije? Na šta treba obratiti posebnu pažnju?
+Da li postoji nešto što biste željeli vidjeti, ali nije navedeno u pitanjima?
