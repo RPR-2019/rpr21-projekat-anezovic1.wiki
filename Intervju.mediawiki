@@ -1,28 +1,52 @@
 1. Da li želite da aplikacija omogući pretraživanje i dodavanje recepata?
 
+Odgovor: Da.
+
 2. Da li želite da se omoguće još neke pretrage? Npr. po namirnicama ili po vrsti pripreme jela
+
+Odgovor: Potrebno je omoguciti pretragu po tipu jela. Tip moze biti: glavno jelo, predjelo, desert. Omoguciti dodavanje tipova jela.
 
 3. Da li postoje neka ograničenja koja želite da se uvedu kada su u pitanju jela? Npr. Ne smiju se unositi jela koja se 
 pripremaju više od tri sata. Koje kategorije jela želite da aplikacija posjeduje?
 
+Odgovor: Nema ogranicenja. Neka se mogu unijeti kategorije, a na pocetku nema nijedna kategorija.
+
 4. Da li korisnik treba imati mogućnost kreiranja svog account-a, čime će moći pretraživati i dodavati recepte? 
 Da li je prilikom kreiranja account-a dovoljno unijeti ime, prezime i password ili želite da se unesu još neki podaci?
+
+Odgovor: Da. Nije potrebno unositi dodatne podatke pored imena, prezimena, korisnickog imena i passworda.
 
 5. Koje stavke u glavnom meniju želite? Npr. Neke od njih mogu biti 'Recepti', 'Namirnice' i 'Jela'.
 Da li želite dodati još neke ili želite da meni ima nešto skroz drugo?
 
+Odgovor: Uredu je da budu te tri stavke
+
 6. Da li želite da vaša aplikacija nudi i slike različitih jela?
+
+Odgovor: Kao dodatna neobavezna funkcionalnost moze biti ovo.
 
 7. Da li želite da se za svaki recept omogući prikaz količine sastojaka u odnosu na unos broja serviranja? Npr. Ako se unese
 broj 2 (2 porcije) dobit ćete 60 g nečega, ali ako se unese broj 3, onda je 90 g itd.
 
+Odgovor: Da.
+
 8. Da li želite da se nekako prikažu i nutritivne vrijednosti jela?
+
+Odgovor: Ne.
 
 9. Da li korisnik smije mijenjati recepte koje je već dodao?
 
+Odgovor: Da.
+
 10. Kakav vizuelni izgled želite? Da li želite neke određene teme ili boje da preovladavaju na aplikaciji?
+
+Odgovor: Ne znam, to prepustam Vama.
 
 11. Da li želite da su količine sastojaka izražene isključivo pomoću SI standardnih jedinica?
 
+Odgovor: Da.
+
 12. Možete li samo kratko istaći najbitnije karakteristike aplikacije? Na šta treba obratiti posebnu pažnju?
 Da li postoji nešto što biste željeli vidjeti, ali nije navedeno u pitanjima?
+
+Odgovor: Potrebno je da se mogu recepti exportovati u vidu pdf dokumenata. Potrebno je da se mogu recepti unositi putem xml dokumenata u aplikaciju, dakle, import.
